@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/hcgi/platform/api/collections/zip_coverage/records", "destination": "/api/zip-coverage" },
+    { "source": "/((?!index-|api/|hcgi/).*)", "destination": "/index.html" }
+  ]
+}
